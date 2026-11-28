@@ -1,0 +1,9 @@
+{
+  "name": "cis3339-homework1",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix vue-frontend run build",
+    "start": "npm --prefix backend start"
+  }
+}

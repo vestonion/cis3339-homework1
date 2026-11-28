@@ -12,3 +12,16 @@ nav {
 nav a {
   margin-right: 8px;
 }
+
+@media (max-width: 600px) {
+  input,
+  select {
+    max-width: 100%;
+  }
+
+  table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+}
