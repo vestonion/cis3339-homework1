@@ -1,0 +1,14 @@
+body {
+  margin: 8px;
+  color: #000;
+  background: #fff;
+  font-family: "Times New Roman", Times, serif;
+}
+
+nav {
+  margin-bottom: 24px;
+}
+
+nav a {
+  margin-right: 8px;
+}
